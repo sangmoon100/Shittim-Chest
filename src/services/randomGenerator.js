@@ -3,7 +3,7 @@ const { randomInt } = require('crypto');
 let next = 1;
 let a = 0;
 let c = 0;
-const m = 2 ** 7;
+const m = 2 ** 8;
 
 function initRandom(seed) {
     // 시드 기반으로 소수 후보 선택
@@ -18,8 +18,8 @@ function initRandom(seed) {
     }
     next = seed;
     primes.forEach((value) => {
-        if (value > 1000) a = value;
-        if (value > 10 && value < 1000) c = value;
+        if (value > 10 && value < 1000) a = value;
+        if (value > 1000) c = value;
     });
 }
 
